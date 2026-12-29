@@ -1,0 +1,10 @@
+TURNOS
+Creado por Pablo · Asina
+© 2026. Todos los derechos reservados.
+
+Esta app se publica solo para que la usen las personas a las que se les facilita
+el enlace. No se permite copiarla, modificarla, distribuirla ni publicarla como
+propia sin permiso de su autor.
+
+Incluye PDF.js, de Mozilla, que tiene su propia licencia (Apache 2.0).
+El texto está en pdfjs-LICENSE.txt.
